@@ -1,0 +1,9 @@
+<component name="libraryTable">
+  <library name="calculatrice-config-repo">
+    <CLASSES>
+      <root url="jar://$PROJECT_DIR$/TP7-AMS-VGemini-main/calculatrice-config-repo.zip!/" />
+    </CLASSES>
+    <JAVADOC />
+    <SOURCES />
+  </library>
+</component>

@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="ProjectModuleManager">
+    <modules>
+      <module fileurl="file://$PROJECT_DIR$/TP7-AMS-VGemini-main/assistant-service/assistant-service.iml" filepath="$PROJECT_DIR$/TP7-AMS-VGemini-main/assistant-service/assistant-service.iml" />
+      <module fileurl="file://$PROJECT_DIR$/TP7-AMS-VGemini-main/config-service/config-service.iml" filepath="$PROJECT_DIR$/TP7-AMS-VGemini-main/config-service/config-service.iml" />
+      <module fileurl="file://$PROJECT_DIR$/TP7-AMS-VGemini-main/gateway-service/gateway-service.iml" filepath="$PROJECT_DIR$/TP7-AMS-VGemini-main/gateway-service/gateway-service.iml" />
+      <module fileurl="file://$PROJECT_DIR$/TP7-AMS-VGemini-main/eureka-service/src/main/main.iml" filepath="$PROJECT_DIR$/TP7-AMS-VGemini-main/eureka-service/src/main/main.iml" />
+      <module fileurl="file://$PROJECT_DIR$/TP7-AMS-VGemini-main/TP3-AMS/src/main/main2.iml" filepath="$PROJECT_DIR$/TP7-AMS-VGemini-main/TP3-AMS/src/main/main2.iml" />
+      <module fileurl="file://$PROJECT_DIR$/TP7-AMS-VGemini-main/historique-service/src/main/main3.iml" filepath="$PROJECT_DIR$/TP7-AMS-VGemini-main/historique-service/src/main/main3.iml" />
+      <module fileurl="file://$PROJECT_DIR$/TP7-AMS-VGemini-main/historique-service/src/test/test.iml" filepath="$PROJECT_DIR$/TP7-AMS-VGemini-main/historique-service/src/test/test.iml" />
+      <module fileurl="file://$PROJECT_DIR$/TP7-AMS-VGemini-main/TP3-AMS/src/test/test2.iml" filepath="$PROJECT_DIR$/TP7-AMS-VGemini-main/TP3-AMS/src/test/test2.iml" />
+      <module fileurl="file://$PROJECT_DIR$/TP7-AMS-VGemini-main/eureka-service/src/test/test3.iml" filepath="$PROJECT_DIR$/TP7-AMS-VGemini-main/eureka-service/src/test/test3.iml" />
+    </modules>
+  </component>
+</project>
