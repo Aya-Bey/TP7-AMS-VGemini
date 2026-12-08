@@ -3,9 +3,10 @@
 Atelier Spring AI : un assistant en langage naturel (Gemini) pilote les services de calcul et d'historique grâce au protocole MCP.
 
 **Etudiante : Aya Bey — MPI1**
-Faculté des sciences de Sfax · Matière : Architecture MicroServices · Enseignantes :Mdme Corinne Amel ZAYANI,Mdme Amal ABID · Année 2026-2027.
+Faculté des sciences de Sfax · Matière : Architecture MicroServices · Enseignantes :  Mdme Corinne Amel ZAYANI, Mdme Amal ABID · Année 2026-2027.
 
-## Architecture
+architecture
+
 
 ```mermaid
 %%{init: {'theme':'base','themeVariables':{'background':'#ffffff','primaryColor':'#ffffff','primaryTextColor':'#000000','primaryBorderColor':'#000000','lineColor':'#000000','textColor':'#000000','clusterBkg':'#ffffff','clusterBorder':'#000000','edgeLabelBackground':'#ffffff','titleColor':'#000000'}}}%%
